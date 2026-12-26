@@ -14,7 +14,7 @@ propagated with **SGP4** from the real CelesTrak element set of **SENTINEL-2A (N
 - Runs fully offline from bundled snapshots.
 - Deterministic: the same seed and the same data always reproduce the same run.
 
-**Play it:** https://ronaksarda.github.io/dead-reckoning/ · **30-second demo:** [`docs/demo/dead-reckoning-30s.mp4`](docs/demo/dead-reckoning-30s.mp4) · **Submission kit:** [`SUBMISSION.md`](SUBMISSION.md)
+**Play it:** https://pranavraj-k.github.io/dead-reckoning/ · **30-second demo:** [`docs/demo/dead-reckoning-30s.mp4`](docs/demo/dead-reckoning-30s.mp4) · **Submission kit:** [`SUBMISSION.md`](SUBMISSION.md)
 
 ---
 

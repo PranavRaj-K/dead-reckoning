@@ -13,7 +13,7 @@ Dead Reckoning
 
 ## Links
 
-- **Live demo:** https://ronaksarda.github.io/dead-reckoning/
+- **Live demo:** https://pranavraj-k.github.io/dead-reckoning/
 - **Repository:** https://github.com/PranavRaj-K/dead-reckoning
 - **30-second demo video:** upload `docs/demo/dead-reckoning-30s.mp4` to YouTube (unlisted) or Google Drive
   and paste that link. The project page does not accept video uploads. English captions are burned in.
